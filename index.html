@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beta · Data Kapital</title>
+<meta name="claude:search" content="Beta, a aplicação de estimação econométrica da Data Kapital, com dados de Angola do INE e do BNA (contas nacionais, preços, moeda e crédito, sector externo, PIB por província e censo de 2024) e indicadores internacionais: estatística descritiva com matriz de correlação, testes de hipóteses, regressão, raiz unitária, ARIMA e VAR. Cada resultado traz uma interpretação em texto corrido, a avaliação da qualidade da amostra com correcções, estudos sobre o tema e um relatório em Word com as tabelas em anexo no formato APA.">
+<link rel="icon" href="assets/beta-emblema.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-vista="analise" data-modo="aprender">
+<a class="saltar" href="#pAnalise">Saltar para a análise</a>
+<header class="topo">
+  <div class="topo-in">
+    <div class="marca-beta">
+      <svg class="emblema" viewBox="-323 -796 1120 1120" aria-hidden="true" focusable="false"><circle cx="237" cy="-236" r="560"/><path transform="translate(-6 0) scale(1,-1)" d="M-9 -127 128 368Q141 416 155.5 454.5Q170 493 193.0 536.5Q216 580 243.0 609.5Q270 639 309.0 658.5Q348 678 393 678Q440 678 477.0 653.5Q514 629 514 577Q514 520 474.5 469.0Q435 418 386 396V395Q419 392 446.5 362.5Q474 333 474 284Q474 215 421.0 136.5Q368 58 297 19Q244 -11 173 -11Q144 -11 107 6L69 -127Q55 -176 38 -205H-40Q-24 -181 -9 -127ZM233 477 119 45Q119 29 132.5 18.5Q146 8 167 8Q249 8 317.0 110.0Q385 212 385 317Q385 376 345 376Q336 376 319.5 372.0Q303 368 295 368Q282 368 273.5 374.5Q265 381 265 390Q265 414 309 414Q312 414 328.0 411.0Q344 408 352 408Q383 408 412.5 464.0Q442 520 442 566Q442 619 424.0 638.0Q406 657 375 657Q325 657 288.5 604.0Q252 551 233 477Z"/></svg>
+      <div class="marca-texto"><p class="nome-app">Beta</p><p class="nome-sub">Estimação econométrica</p></div>
+    </div>
+    <span class="topo-sep" aria-hidden="true"></span>
+    <img class="logo-dk" src="assets/dk-logo-escuro.png" alt="Data Kapital" width="311" height="154">
+    <div class="topo-dir">
+      <div id="estadoMotor" class="estado-motor" data-estado="a-carregar" role="status" aria-live="polite">
+        <span class="ponto" aria-hidden="true"></span><span id="estadoTexto">A preparar o motor</span>
+        <progress id="estadoBarra" max="100" value="0" aria-label="Progresso do motor"></progress>
+        <button id="btRepetirMotor" type="button" class="mini" hidden>Tentar de novo</button>
+      </div>
+      <button id="btRelatorioTopo" type="button" class="botao-topo">Extrair Relatório</button>
+      <div id="modo" class="modo" role="radiogroup" aria-label="Modo de utilização">
+        <button type="button" role="radio" data-modo="aprender" aria-checked="true">Aprender</button>
+        <button type="button" role="radio" data-modo="profissional" aria-checked="false">Profissional</button>
+      </div>
+      <button id="btTema" type="button" class="tema" aria-label="Mudar o tema">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="grelha">
+  <nav id="vistas" class="vistas" aria-label="Painéis">
+    <button type="button" data-vista="dados">Dados</button>
+    <button type="button" data-vista="analise" aria-pressed="true">Análise</button>
+    <button type="button" data-vista="copiloto">Assistente</button>
+  </nav>
+
+  <aside id="pDados" class="painel p-dados" aria-labelledby="tDados">
+    <h2 id="tDados" class="painel-titulo">Dados</h2>
+    <label class="rot" for="selConjunto">Conjunto de dados</label>
+    <select id="selConjunto"><option>A carregar o catálogo…</option></select>
+    <label class="botao secundario carregar">Carregar ficheiro CSV<input id="inFicheiro" type="file" accept=".csv,.tsv,.txt,text/csv,text/plain"></label>
+    <p class="ajuda">Também pode arrastar o ficheiro para este painel. É lido neste navegador e não sai dele.</p>
+    <div id="infoConjunto" class="info-conjunto"></div>
+    <div class="juntar">
+      <button id="btJuntar" type="button" class="secundario" disabled>Juntar dados de outro conjunto</button>
+      <p class="ajuda">Acrescente a este conjunto variáveis de outra base (por exemplo, inflação do INE com moeda do BNA) e analise-as em conjunto.</p>
+    </div>
+    <div class="var-cabeca">
+      <h3 class="sub">Variáveis</h3>
+      <label class="oculto" for="inFiltro">Procurar variável</label>
+      <input id="inFiltro" type="search" placeholder="Procurar" autocomplete="off">
+    </div>
+    <p class="ajuda ajuda-sel">Marque as variáveis que quer analisar: a estatística descritiva, a matriz de correlação e a leitura da amostra ficam a um clique.</p>
+    <ul id="listaVariaveis" class="variaveis"></ul>
+    <div id="barraSel" class="barra-sel" hidden>
+      <p id="nSel" class="n-sel"></p>
+      <div class="linha-accoes">
+        <button id="btAnalisarSel" type="button" class="primario precisa-motor" disabled>Analisar variáveis</button>
+        <button id="btLimparSel" type="button" class="ligacao">Limpar</button>
+      </div>
+    </div>
+    <details class="criar">
+      <summary>Criar variáveis</summary>
+      <form id="fCriar" class="form-criar">
+        <label>Variável<select name="variavel"></select></label>
+        <label>Transformação<select name="tipo"></select></label>
+        <button id="btCriar" type="submit" class="secundario precisa-motor" disabled>Criar</button>
+      </form>
+      <p class="sub-criar">Variáveis construídas</p>
+      <div class="linha-accoes">
+        <button id="btTendencia" type="button" class="mini precisa-motor" disabled>Tendência linear</button>
+        <button id="btSazonais" type="button" class="mini precisa-motor" disabled hidden>Dummies sazonais</button>
+      </div>
+      <form id="fDummy" class="form-dummy">
+        <div id="blocoDummy" hidden>
+          <p class="sub-criar">Variável binária (dummy) de período</p>
+          <div class="linha-dummy">
+            <label>De<select name="inicio"></select></label>
+            <label>a<select name="fim"></select></label>
+            <button type="submit" class="mini precisa-motor" disabled>Criar</button>
+          </div>
+        </div>
+      </form>
+      <p class="ajuda">Também pode transformar as variáveis directamente nos formulários de cada análise.</p>
+    </details>
+    <div class="linha-accoes rodape-dados">
+      <button id="btVerDados" type="button" class="secundario">Ver dados</button>
+      <button id="btExportarCsv" type="button" class="secundario precisa-motor" disabled>Descarregar CSV</button>
+    </div>
+  </aside>
+
+  <section id="pAnalise" class="painel p-analise" aria-labelledby="tAnalise" tabindex="-1">
+    <h2 id="tAnalise" class="oculto">Análise</h2>
+    <div id="metodos" class="ciclo" role="tablist" aria-label="Ciclo de análise">
+      <button type="button" role="tab" data-metodo="explorar" aria-controls="fMetodo" aria-selected="true"><span class="passo">1</span>Descritiva</button>
+      <button type="button" role="tab" data-metodo="inferencia" aria-controls="fMetodo" aria-selected="false" tabindex="-1"><span class="passo">2</span>Inferência</button>
+      <button type="button" role="tab" data-metodo="raiz" aria-controls="fMetodo" aria-selected="false" tabindex="-1"><span class="passo">3</span>Raiz unitária</button>
+      <button type="button" role="tab" data-metodo="mqo" aria-controls="fMetodo" aria-selected="false" tabindex="-1"><span class="passo">4</span>Regressão</button>
+      <button type="button" role="tab" data-metodo="arima" aria-controls="fMetodo" aria-selected="false" tabindex="-1"><span class="passo">5</span>ARIMA</button>
+      <button type="button" role="tab" data-metodo="var" aria-controls="fMetodo" aria-selected="false" tabindex="-1"><span class="passo">6</span>VAR</button>
+      <button type="button" role="tab" data-metodo="relatorio" aria-controls="fMetodo" aria-selected="false" tabindex="-1"><span class="passo">7</span>Relatório</button>
+    </div>
+    <form id="fMetodo" class="formulario" role="tabpanel" aria-label="Opções do método" novalidate></form>
+    <div id="avisos" class="avisos" aria-live="polite"></div>
+    <div id="resultado" class="resultado">
+      <p class="vazio-res">A preparar os dados…</p>
+    </div>
+    <details class="registo">
+      <summary>Registo da sessão <span id="nRegisto" class="contador">0</span></summary>
+      <ol id="listaRegisto"></ol>
+      <button id="btExportarRegisto" type="button" class="secundario" disabled>Descarregar registo (CSV)</button>
+    </details>
+  </section>
+
+  <aside id="pCopiloto" class="painel p-copiloto" aria-labelledby="tCopiloto">
+    <h2 id="tCopiloto" class="painel-titulo">Meu assistente Beta</h2>
+    <p id="copEstado" class="cop-estado" role="status">A ligar o assistente…</p>
+    <div id="copCorpo" hidden>
+      <div class="cop-tarefas">
+        <button type="button" class="secundario" data-tarefa="sugerir">Sugerir a próxima análise</button>
+        <button type="button" class="secundario" data-tarefa="interpretar">Interpretar o resultado</button>
+        <button type="button" class="secundario" data-tarefa="redigir">Redigir para o relatório</button>
+      </div>
+      <label class="rot" for="inPergunta">Pergunta de investigação (opcional)</label>
+      <input id="inPergunta" type="text" maxlength="300" placeholder="Ex.: o petróleo ainda explica o crescimento não petrolífero?">
+      <div id="conversa" class="conversa" aria-live="polite"></div>
+      <form id="fChat" class="chat">
+        <label class="oculto" for="inChat">Mensagem ao assistente Beta</label>
+        <textarea id="inChat" rows="2" placeholder="Escreva ao seu assistente Beta"></textarea>
+        <div class="linha-accoes">
+          <button type="submit" class="primario">Enviar</button>
+          <button id="btParar" type="button" class="secundario" hidden>Parar</button>
+          <button id="btLimpar" type="button" class="ligacao" hidden>Limpar conversa</button>
+        </div>
+      </form>
+    </div>
+    <p class="cop-nota">O assistente vê os nomes e o resumo das variáveis, os resultados do motor e os estudos do espaço «Estudos sobre o tema», não os dados. Os números que cita são conferidos com o motor; os que não constam dos resultados ficam assinalados.</p>
+  </aside>
+</main>
+
+<footer class="rodape">
+  <img class="logo-rodape logo-claro" src="assets/dk-logo-claro.png" alt="Data Kapital" width="330" height="158">
+  <img class="logo-rodape logo-escuro" src="assets/dk-logo-escuro.png" alt="Data Kapital" width="311" height="154">
+  <p>Beta, versão 0.4.1 (pré-visualização). Os cálculos correm neste navegador e os dados não saem dele. <a href="https://datakapitalz.com">datakapitalz.com</a></p>
+  <p class="assinatura"><em>We measure it!</em></p>
+</footer>
+<script type="module" src="js/app.js"></script>
+<dialog id="dlgJuntar" class="dialogo" aria-labelledby="tJuntar">
+  <form id="fJuntar" method="dialog">
+    <h2 id="tJuntar">Juntar dados de outro conjunto</h2>
+    <p class="ajuda" id="jBase"></p>
+    <label class="rot" for="jConjunto">Conjunto de onde vêm as variáveis</label>
+    <select id="jConjunto"></select>
+    <p id="jInfo" class="j-info" aria-live="polite"></p>
+    <label id="jAgregWrap" class="rot" for="jAgreg" hidden>Conversão das frequências
+      <select id="jAgreg">
+        <option value="media">Média do período (taxas, índices, preços)</option>
+        <option value="fim">Valor do fim do período (saldos, como moeda e reservas)</option>
+        <option value="soma">Soma do período (fluxos, como exportações)</option>
+      </select>
+    </label>
+    <div id="jVarsWrap" hidden>
+      <div class="j-cabeca"><span class="rot">Variáveis a acrescentar</span>
+        <input id="jFiltro" type="search" placeholder="Procurar" aria-label="Procurar variáveis">
+        <button id="jTodas" type="button" class="ligacao">Marcar todas</button></div>
+      <div id="jVars" class="j-vars"></div>
+    </div>
+    <p id="jErro" class="aviso-metodo" role="alert" hidden></p>
+    <div class="j-accoes">
+      <button id="jOk" type="button" class="primario" disabled>Juntar e analisar</button>
+      <button type="submit" value="cancelar" class="secundario">Cancelar</button>
+    </div>
+  </form>
+</dialog>
+</body>
+</html>
