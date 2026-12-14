@@ -1,0 +1,1594 @@
+{
+ "versao": "2026-12",
+ "nota": "Estudos empíricos verificados para o espaço «Estudos sobre o tema». Cada referência foi conferida na fonte (editora, repositório ou RePEc) em Dezembro de 2026. As conclusões são resumos da Data Kapital, não citações.",
+ "estudos": [
+  {
+   "id": "kyei-klein-2009",
+   "autores": [
+    "Kyei, A. Y.",
+    "Klein, N."
+   ],
+   "ano": 2009,
+   "titulo": "Understanding inflation inertia in Angola",
+   "tipo": "documento",
+   "serie": "IMF Working Paper No. 2009/098",
+   "editora": "International Monetary Fund",
+   "url": "https://www.imf.org/en/publications/wp/issues/2016/12/31/understanding-inflation-inertia-in-angola-22922",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "Modelo vectorial de correcção do erro (VECM)",
+   "tipologia": "VECM / cointegração",
+   "temas": [
+    "inflacao",
+    "cambio",
+    "moeda"
+   ],
+   "conclusao": "A trajectória da inflação em Angola foi determinada sobretudo pelos movimentos da taxa de câmbio. Os autores defendem que uma maior flexibilidade cambial, com apreciação gradual, ajudaria a moderar os preços, por via do custo das importações e de uma menor injecção de liquidez pelo BNA, e sublinham a importância de acompanhar os agregados monetários e de melhorar a gestão da liquidez."
+  },
+  {
+   "id": "lariau-2016",
+   "autores": [
+    "Lariau, A.",
+    "El-Said, M.",
+    "Takebe, M."
+   ],
+   "ano": 2016,
+   "titulo": "An assessment of the exchange rate pass-through in Angola and Nigeria",
+   "tipo": "documento",
+   "serie": "IMF Working Paper No. 2016/191",
+   "editora": "International Monetary Fund",
+   "doi": "10.5089/9781475537529.001",
+   "geografia": "Angola e Nigéria",
+   "regiao": "Angola",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "Relações de longo prazo entre câmbio e preços (cointegração), com termos de interacção para medir a evolução da transmissão",
+   "tipologia": "VECM / cointegração",
+   "temas": [
+    "inflacao",
+    "cambio"
+   ],
+   "conclusao": "Em Angola, a transmissão das variações cambiais aos preços no consumidor é elevada no longo prazo, mas enfraqueceu nos anos mais recentes, o que os autores associam à desdolarização da economia. Na Nigéria não há relação estável de longo prazo entre câmbio e preços nem efeito significativo na inflação total, embora o efeito na inflação subjacente seja significativo."
+  },
+  {
+   "id": "maquiadi-2026",
+   "autores": [
+    "Maquiadi, M."
+   ],
+   "ano": 2026,
+   "titulo": "Inflation responses to FX demand and supply shocks under exchange rate segmentation: Evidence from Angola",
+   "tipo": "documento",
+   "serie": "REM Working Paper 0421-2026",
+   "editora": "ISEG, Universidade de Lisboa",
+   "url": "https://ideas.repec.org/p/ise/remwps/wp04212026.html",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "VAR estrutural bayesiano com restrições de sinal e projecções locais, com o câmbio oficial e o paralelo",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "inflacao",
+    "cambio"
+   ],
+   "conclusao": "Os choques na procura de divisas têm efeitos inflacionistas rápidos, persistentes e estatisticamente significativos, enquanto os choques positivos na oferta de divisas produzem efeitos desinflacionistas mais fracos. O mercado cambial paralelo pesa na formação de preços de alguns sectores; o estudo avalia ainda se o grau de segmentação cambial altera a intensidade da transmissão."
+  },
+  {
+   "id": "acuna-2018",
+   "autores": [
+    "Acuña, L. T. R. R."
+   ],
+   "ano": 2018,
+   "titulo": "Prices, money and the exchange rate in Angola: An analysis of the relationships",
+   "tipo": "dissertacao",
+   "grau": "Trabalho de projecto de mestrado",
+   "instituicao": "NOVA School of Business and Economics",
+   "url": "https://core.ac.uk/download/157640616.pdf",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "2007–2014",
+   "frequencia": "mensal",
+   "metodo": "VECM pelo procedimento de Johansen, com dois vectores de cointegração: equilíbrio do mercado monetário e doença holandesa",
+   "tipologia": "VECM / cointegração",
+   "temas": [
+    "inflacao",
+    "cambio",
+    "moeda",
+    "petroleo"
+   ],
+   "conclusao": "A transmissão do câmbio aos preços é completa no longo prazo e a moeda é neutra. Os preços corrigem os desvios dos dois equilíbrios de longo prazo de forma significativa, mas lenta; a taxa de câmbio paralela tem o maior efeito de curto prazo, e o efeito da massa monetária é mais fraco do que o do câmbio. O autor conclui que o câmbio é o instrumento mais eficaz para conter a inflação."
+  },
+  {
+   "id": "dacosta-rodriguez-2020",
+   "autores": [
+    "da Costa Antonio, A. E.",
+    "Rodriguez-Gil, A."
+   ],
+   "ano": 2020,
+   "titulo": "Oil-shocks and fiscal policy procyclicality in Angola: Assessing the role of asymmetries and institutions",
+   "tipo": "artigo",
+   "revista": "Review of Development Economics",
+   "volume": "24",
+   "numero": "1",
+   "paginas": "209–237",
+   "doi": "10.1111/rode.12633",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "2004–2014",
+   "frequencia": "mensal",
+   "metodo": "Modelo vectorial de correcção do erro com limiar (TVECM)",
+   "tipologia": "Limiar / não linear",
+   "temas": [
+    "petroleo",
+    "orcamento"
+   ],
+   "conclusao": "A receita e a despesa públicas reagem de forma pró-cíclica aos choques do petróleo, e a receita é mais pró-cíclica nas subidas do preço do que nas descidas. A qualidade das instituições, as entradas líquidas de capitais, a abertura financeira e as regras orçamentais influenciam o grau de pró-ciclicidade."
+  },
+  {
+   "id": "biedermann-2023",
+   "autores": [
+    "Biedermann, Z.",
+    "Barczikay, T.",
+    "Szalai, L."
+   ],
+   "ano": 2023,
+   "titulo": "The Dutch disease in Angola: An empirical analysis",
+   "tipo": "artigo",
+   "revista": "Engineering Proceedings",
+   "volume": "39",
+   "numero": "1",
+   "artigo": "40",
+   "doi": "10.3390/engproc2023039040",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "2005–2018",
+   "frequencia": "mensal",
+   "metodo": "ARDL não linear (NARDL) entre o preço real do petróleo e a taxa de câmbio efectiva real do kwanza",
+   "tipologia": "ARDL / NARDL",
+   "temas": [
+    "petroleo",
+    "cambio",
+    "diversificacao"
+   ],
+   "conclusao": "O preço do petróleo e a taxa de câmbio efectiva real do kwanza estão cointegrados, o que os autores lêem como um sinal claro de doença holandesa. A relação de longo prazo é simétrica: as subidas e as descidas do petróleo afectam o câmbio com intensidade semelhante, ao contrário da assimetria que esperavam."
+  },
+  {
+   "id": "vaz-2019",
+   "autores": [
+    "Vaz, C."
+   ],
+   "ano": 2019,
+   "titulo": "Implications of oil price shocks for the macroeconomy of African oil exporting countries: Evidence from Angola and Nigeria",
+   "tipo": "dissertacao",
+   "grau": "Dissertação de mestrado",
+   "instituicao": "Universidade Católica Portuguesa",
+   "url": "https://core.ac.uk/download/199176567.pdf",
+   "geografia": "Angola e Nigéria",
+   "regiao": "Angola",
+   "periodo": "2002–2017",
+   "frequencia": "trimestral",
+   "metodo": "VAR estrutural recursivo com o preço real do petróleo, o PIB real, o câmbio real e os preços no consumidor",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "cambio",
+    "inflacao"
+   ],
+   "conclusao": "Em Angola, o preço do petróleo causa, no sentido de Granger, o PIB, o câmbio real e os preços: um choque positivo aumenta o PIB no curto prazo, aprecia o câmbio real e reduz a inflação com cerca de três trimestres de desfasamento. O petróleo explica perto de 30% da variância do PIB e 40% da do câmbio, e Angola mostra-se mais vulnerável do que a Nigéria.",
+   "nota": "O PIB angolano, publicado com frequência anual, foi convertido em trimestral pelo método de Denton."
+  },
+  {
+   "id": "mohammed-2018",
+   "autores": [
+    "Mohammed, M."
+   ],
+   "ano": 2018,
+   "titulo": "Oil production and economic growth in Angola",
+   "tipo": "artigo",
+   "revista": "International Journal of Energy Economics and Policy",
+   "volume": "8",
+   "numero": "2",
+   "paginas": "127–131",
+   "url": "https://www.econjournals.com/index.php/ijeep/article/view/5963",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "1985–2015",
+   "frequencia": "anual",
+   "metodo": "ARDL com testes de causalidade de Granger",
+   "tipologia": "ARDL / NARDL",
+   "temas": [
+    "petroleo",
+    "crescimento"
+   ],
+   "conclusao": "A produção de petróleo e o crescimento económico estão cointegrados, com causalidade de longo prazo da produção petrolífera para o crescimento e sem causalidade no sentido inverso. Para o autor, isto mostra a dependência do crescimento angolano da procura externa de petróleo e reforça a necessidade de diversificar a economia."
+  },
+  {
+   "id": "reis-serafim-2018",
+   "autores": [
+    "Reis, C. F.",
+    "Serafim, J."
+   ],
+   "ano": 2018,
+   "titulo": "Growth and debt in Angola at provincial level",
+   "tipo": "documento",
+   "serie": "CEsA/CSG Working Paper 172/2018",
+   "editora": "ISEG, Universidade de Lisboa",
+   "url": "https://core.ac.uk/download/161850044.pdf",
+   "geografia": "Angola (províncias)",
+   "regiao": "Angola",
+   "periodo": "2004–2015",
+   "frequencia": "anual",
+   "metodo": "Modelos espaciais com dados provinciais",
+   "tipologia": "Painel",
+   "temas": [
+    "divida",
+    "orcamento",
+    "crescimento"
+   ],
+   "conclusao": "Os três modelos espaciais estimados com dados das províncias angolanas apontam no mesmo sentido: a despesa pública aumenta o crescimento do PIB, enquanto a dívida o reduz."
+  },
+  {
+   "id": "kyle-2007",
+   "autores": [
+    "Kyle, S. C."
+   ],
+   "ano": 2007,
+   "titulo": "Oil, growth and political development in Angola",
+   "tipo": "documento",
+   "serie": "Working Paper",
+   "editora": "Cornell University, Department of Applied Economics and Management",
+   "url": "https://ageconsearch.umn.edu/record/127007",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": null,
+   "frequencia": "anual",
+   "metodo": "Índice de distorção da estrutura produtiva face às trajectórias-padrão de Chenery e Syrquin",
+   "tipologia": "Análise descritiva",
+   "temas": [
+    "petroleo",
+    "diversificacao",
+    "cambio"
+   ],
+   "conclusao": "A dependência extrema do petróleo produziu em Angola um caso severo de doença holandesa: a tendência de apreciação do kwanza é uma das maiores ameaças à recuperação da economia não petrolífera, devastada pela guerra. O autor quantifica as distorções da estrutura produtiva e discute a gestão da receita petrolífera ao longo do tempo."
+  },
+  {
+   "id": "cangombe-2025",
+   "autores": [
+    "Cangombe, E. L.",
+    "Almeida, L. G.",
+    "Tavares, F. O."
+   ],
+   "ano": 2025,
+   "titulo": "Determinants of banking profitability in Angola: A panel data analysis with dynamic GMM estimation",
+   "tipo": "artigo",
+   "revista": "Risks",
+   "volume": "13",
+   "numero": "7",
+   "artigo": "123",
+   "doi": "10.3390/risks13070123",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "2016–2023",
+   "frequencia": "anual",
+   "metodo": "Painel dinâmico estimado pelo método generalizado dos momentos (GMM)",
+   "tipologia": "Painel",
+   "temas": [
+    "banca",
+    "crescimento",
+    "inflacao"
+   ],
+   "conclusao": "O risco de crédito, a eficiência operacional e a liquidez são determinantes críticos da rendibilidade dos bancos angolanos. A concentração bancária tem efeitos mistos, o crescimento económico favorece a rendibilidade e a inflação prejudica-a; a pandemia de COVID-19 degradou a qualidade dos activos e aumentou o crédito malparado e as provisões."
+  },
+  {
+   "id": "congo-2019",
+   "autores": [
+    "Congo, M. M."
+   ],
+   "ano": 2019,
+   "titulo": "O que determina os créditos não produtivos: O caso de Angola",
+   "tipo": "dissertacao",
+   "grau": "Dissertação de mestrado",
+   "instituicao": "Instituto Superior de Contabilidade e Administração de Lisboa, Instituto Politécnico de Lisboa",
+   "url": "https://repositorio.ipl.pt/handle/10400.21/12906",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "2012–2017",
+   "frequencia": "anual",
+   "metodo": "Painel de 21 bancos com efeitos fixos, estimado por MQO e por mínimos quadrados em dois passos",
+   "tipologia": "Painel",
+   "temas": [
+    "banca",
+    "crescimento",
+    "inflacao",
+    "cambio"
+   ],
+   "conclusao": "O rácio de crédito não produtivo diminui com a dimensão do banco, a carteira de crédito, o crescimento do PIB e a inflação, e aumenta com a rendibilidade dos activos e dos capitais próprios e com a taxa de câmbio do kwanza face ao dólar."
+  },
+  {
+   "id": "ben-yedder-2023",
+   "autores": [
+    "Ben Yedder, N.",
+    "El Weriemmi, M.",
+    "Bakari, S."
+   ],
+   "ano": 2023,
+   "titulo": "Boosting economic growth in Angola: Unveiling the dynamics of domestic investments and exports",
+   "tipo": "documento",
+   "serie": "MPRA Paper No. 119480",
+   "editora": "Munich Personal RePEc Archive",
+   "url": "https://mpra.ub.uni-muenchen.de/119480/",
+   "geografia": "Angola",
+   "regiao": "Angola",
+   "periodo": "2002–2022",
+   "frequencia": "anual",
+   "metodo": "Cointegração e modelo ARDL",
+   "tipologia": "ARDL / NARDL",
+   "temas": [
+    "investimento",
+    "comercio",
+    "crescimento"
+   ],
+   "conclusao": "Os coeficientes de longo prazo do investimento interno e das exportações são positivos, mas não significativos, e o termo de correcção do erro também não é; os autores concluem que não há impacto aparente destas variáveis no crescimento sustentado de Angola.",
+   "nota": "Com cerca de vinte observações anuais, os testes têm pouca potência: a ausência de significância não prova a ausência de efeito."
+  },
+  {
+   "id": "miamo-achuo-2022",
+   "autores": [
+    "Miamo, C. W.",
+    "Achuo, E. D."
+   ],
+   "ano": 2022,
+   "titulo": "Can the resource curse be avoided? An empirical examination of the nexus between crude oil price and economic growth",
+   "tipo": "artigo",
+   "revista": "SN Business & Economics",
+   "volume": "2",
+   "numero": "1",
+   "artigo": "5",
+   "doi": "10.1007/s43546-021-00179-x",
+   "geografia": "32 países da África Subsariana",
+   "regiao": "África Subsariana",
+   "periodo": "1980–2017",
+   "frequencia": "anual",
+   "metodo": "VAR em painel, com causalidade de Toda-Yamamoto e ARDL em painel como verificação",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento"
+   ],
+   "conclusao": "No conjunto dos 32 países, o preço do petróleo tem efeito positivo no crescimento no curto e no longo prazo. Nos 10 exportadores líquidos, o efeito é positivo no curto prazo e negativo no longo prazo, o que os autores lêem como confirmação da maldição dos recursos."
+  },
+  {
+   "id": "babuga-naseem-2022",
+   "autores": [
+    "Babuga, U. T.",
+    "Naseem, N. A. M."
+   ],
+   "ano": 2022,
+   "titulo": "Oil price change and economic growth: Evidence from net Sub-Saharan Africa oil exporting countries",
+   "tipo": "artigo",
+   "revista": "International Journal of Energy Economics and Policy",
+   "volume": "12",
+   "numero": "2",
+   "doi": "10.32479/ijeep.12932",
+   "geografia": "Sete exportadores líquidos de petróleo da África Subsariana, incluindo Angola",
+   "regiao": "África Subsariana",
+   "periodo": null,
+   "frequencia": "anual",
+   "metodo": "Painel dinâmico heterogéneo (Pooled Mean Group)",
+   "tipologia": "Painel",
+   "temas": [
+    "petroleo",
+    "crescimento"
+   ],
+   "conclusao": "A relação entre o preço do petróleo e o PIB real per capita tem a forma de U invertido: acima de um certo limiar, novas subidas do preço passam a reduzir o PIB. Os autores recomendam diversificar a economia e poupar ou investir as receitas extraordinárias dos períodos de preços altos."
+  },
+  {
+   "id": "razafimahefa-2012",
+   "autores": [
+    "Razafimahefa, I. F."
+   ],
+   "ano": 2012,
+   "titulo": "Exchange rate pass-through in sub-Saharan African economies and its determinants",
+   "tipo": "documento",
+   "serie": "IMF Working Paper No. 2012/141",
+   "editora": "International Monetary Fund",
+   "doi": "10.5089/9781475503982.001",
+   "geografia": "África Subsariana",
+   "regiao": "África Subsariana",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "Estimativas da transmissão cambial por país (funções impulso-resposta) e análise dos seus determinantes",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "inflacao",
+    "cambio"
+   ],
+   "conclusao": "A transmissão do câmbio aos preços internos é incompleta, com elasticidade média de cerca de 0,4, e maior nas depreciações do que nas apreciações. É menor nos países com regimes cambiais mais flexíveis e rendimento mais alto, associa-se a inflação baixa, política monetária prudente e política orçamental sustentável, e diminuiu na região desde meados da década de 1990."
+  },
+  {
+   "id": "iwayemi-fowowe-2011",
+   "autores": [
+    "Iwayemi, A.",
+    "Fowowe, B."
+   ],
+   "ano": 2011,
+   "titulo": "Impact of oil price shocks on selected macroeconomic variables in Nigeria",
+   "tipo": "artigo",
+   "revista": "Energy Policy",
+   "volume": "39",
+   "numero": "2",
+   "paginas": "603–612",
+   "url": "https://ideas.repec.org/a/eee/enepol/v39y2011i2p603-612.html",
+   "geografia": "Nigéria",
+   "regiao": "Exportadores de petróleo",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "VAR e testes de causalidade com medidas lineares e assimétricas dos choques petrolíferos",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "cambio"
+   ],
+   "conclusao": "Os choques do preço do petróleo não têm grande impacto na maioria das variáveis macroeconómicas da Nigéria. Os efeitos são assimétricos: são os choques negativos que causam, de forma significativa, o produto e a taxa de câmbio real."
+  },
+  {
+   "id": "farzanegan-markwardt-2009",
+   "autores": [
+    "Farzanegan, M. R.",
+    "Markwardt, G."
+   ],
+   "ano": 2009,
+   "titulo": "The effects of oil price shocks on the Iranian economy",
+   "tipo": "artigo",
+   "revista": "Energy Economics",
+   "volume": "31",
+   "numero": "1",
+   "paginas": "134–151",
+   "url": "https://econpapers.repec.org/RePEc:eee:eneeco:v:31:y:2009:i:1:p:134-151",
+   "geografia": "Irão",
+   "regiao": "Exportadores de petróleo",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "VAR",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "inflacao",
+    "cambio",
+    "orcamento"
+   ],
+   "conclusao": "Os efeitos dos choques do petróleo são assimétricos: tanto as subidas como as descidas do preço aumentam a inflação. As subidas associam-se fortemente ao crescimento da produção industrial, o efeito na despesa pública real é apenas marginal, e a apreciação significativa da taxa de câmbio efectiva real revela sintomas de doença holandesa."
+  },
+  {
+   "id": "mehrara-2008",
+   "autores": [
+    "Mehrara, M."
+   ],
+   "ano": 2008,
+   "titulo": "The asymmetric relationship between oil revenues and economic activities: The case of oil-exporting countries",
+   "tipo": "artigo",
+   "revista": "Energy Policy",
+   "volume": "36",
+   "numero": "3",
+   "paginas": "1164–1168",
+   "url": "https://econpapers.repec.org/RePEc:eee:enepol:v:36:y:2008:i:3:p:1164-1168",
+   "geografia": "Países exportadores de petróleo",
+   "regiao": "Exportadores de petróleo",
+   "periodo": null,
+   "frequencia": "anual",
+   "metodo": "Painel dinâmico com duas medidas de choques petrolíferos",
+   "tipologia": "Painel",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "orcamento"
+   ],
+   "conclusao": "Nos países muito dependentes do petróleo e sem mecanismos institucionais que separem a despesa pública da receita corrente, os choques nas receitas petrolíferas afectam o produto de forma assimétrica. O autor considera cruciais os fundos de estabilização e de poupança e a diversificação do sector real para limitar os danos dos ciclos de subida e queda."
+  },
+  {
+   "id": "mehrara-2009",
+   "autores": [
+    "Mehrara, M."
+   ],
+   "ano": 2009,
+   "titulo": "Reconsidering the resource curse in oil-exporting countries",
+   "tipo": "artigo",
+   "revista": "Energy Policy",
+   "volume": "37",
+   "numero": "3",
+   "paginas": "1165–1169",
+   "url": "https://econpapers.repec.org/RePEc:eee:enepol:v:37:y:2009:i:3:p:1165-1169",
+   "geografia": "Países exportadores de petróleo",
+   "regiao": "Exportadores de petróleo",
+   "periodo": null,
+   "frequencia": "anual",
+   "metodo": "Regressões em painel com efeito de limiar",
+   "tipologia": "Limiar / não linear",
+   "temas": [
+    "petroleo",
+    "crescimento"
+   ],
+   "conclusao": "Existe um limiar a partir do qual o crescimento das receitas petrolíferas passa a prejudicar o produto, de cerca de 18% a 19% ao ano. Uma estimação linear, sem limiar, levaria a concluir erradamente que mais receita petrolífera aumenta sempre o crescimento."
+  },
+  {
+   "id": "husain-2008",
+   "autores": [
+    "Husain, A. M.",
+    "Tazhibayeva, K.",
+    "Ter-Martirosyan, A."
+   ],
+   "ano": 2008,
+   "titulo": "Fiscal policy and economic cycles in oil-exporting countries",
+   "tipo": "documento",
+   "serie": "IMF Working Paper No. 2008/253",
+   "editora": "International Monetary Fund",
+   "doi": "10.5089/9781451871111.001",
+   "geografia": "Países exportadores de petróleo",
+   "regiao": "Exportadores de petróleo",
+   "periodo": null,
+   "frequencia": "anual",
+   "metodo": "VAR em painel com funções impulso-resposta",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "orcamento",
+    "crescimento",
+    "diversificacao"
+   ],
+   "conclusao": "Nos países onde o sector petrolífero é grande face à economia, o preço do petróleo afecta o ciclo da economia não petrolífera apenas através da política orçamental. Retirado o efeito das mudanças orçamentais, os choques do petróleo deixam de ter efeito independente significativo no ciclo."
+  },
+  {
+   "id": "ismail-2010",
+   "autores": [
+    "Ismail, K."
+   ],
+   "ano": 2010,
+   "titulo": "The structural manifestation of the 'Dutch disease': The case of oil exporting countries",
+   "tipo": "documento",
+   "serie": "IMF Working Paper No. 2010/103",
+   "editora": "International Monetary Fund",
+   "doi": "10.5089/9781455200627.001",
+   "geografia": "Amplo grupo de países, incluindo exportadores de petróleo",
+   "regiao": "Exportadores de petróleo",
+   "periodo": "1977–2004",
+   "frequencia": "anual",
+   "metodo": "Implicações de um modelo estrutural testadas com dados da indústria transformadora por sector e país",
+   "tipologia": "Painel",
+   "temas": [
+    "petroleo",
+    "diversificacao"
+   ],
+   "conclusao": "Os aumentos permanentes do preço do petróleo reduzem a produção da indústria transformadora nos países exportadores, como prevê a doença holandesa. Uma indústria mais diversificada em intensidade de capital ajuda a amortecer a volatilidade dos choques petrolíferos."
+  },
+  {
+   "id": "hamilton-1983",
+   "autores": [
+    "Hamilton, J. D."
+   ],
+   "ano": 1983,
+   "titulo": "Oil and the macroeconomy since World War II",
+   "tipo": "artigo",
+   "revista": "Journal of Political Economy",
+   "volume": "91",
+   "numero": "2",
+   "paginas": "228–248",
+   "doi": "10.1086/261140",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1948–1980",
+   "frequencia": "trimestral",
+   "metodo": "VAR e testes de causalidade de Granger",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "emprego"
+   ],
+   "conclusao": "Quase todas as recessões norte-americanas do pós-guerra foram precedidas de subidas acentuadas do preço do petróleo, e o preço do petróleo causa, no sentido de Granger, o produto e o desemprego. O autor mostra que a relação não se explica por outras variáveis macroeconómicas habituais."
+  },
+  {
+   "id": "mork-1989",
+   "autores": [
+    "Mork, K. A."
+   ],
+   "ano": 1989,
+   "titulo": "Oil and the macroeconomy when prices go up and down: An extension of Hamilton's results",
+   "tipo": "artigo",
+   "revista": "Journal of Political Economy",
+   "volume": "97",
+   "numero": "3",
+   "paginas": "740–744",
+   "doi": "10.1086/261625",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1949–1988",
+   "frequencia": "trimestral",
+   "metodo": "VAR com subidas e descidas do preço tratadas separadamente",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento"
+   ],
+   "conclusao": "Alargando a amostra de Hamilton aos anos de queda do preço, o autor mostra que a relação é assimétrica: as subidas do preço do petróleo reduzem o crescimento do produto, mas as descidas não o aumentam de forma significativa."
+  },
+  {
+   "id": "kilian-2009",
+   "autores": [
+    "Kilian, L."
+   ],
+   "ano": 2009,
+   "titulo": "Not all oil price shocks are alike: Disentangling demand and supply shocks in the crude oil market",
+   "tipo": "artigo",
+   "revista": "American Economic Review",
+   "volume": "99",
+   "numero": "3",
+   "paginas": "1053–1069",
+   "doi": "10.1257/aer.99.3.1053",
+   "geografia": "Mercado mundial do petróleo, com efeitos nos Estados Unidos",
+   "regiao": "Global",
+   "periodo": "1973–2007",
+   "frequencia": "mensal",
+   "metodo": "VAR estrutural que separa choques de oferta, de procura agregada e de procura específica de petróleo",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "inflacao"
+   ],
+   "conclusao": "Os choques do preço do petróleo têm efeitos muito diferentes consoante a origem: falhas de oferta, procura agregada mundial ou procura precaucional específica do petróleo. A subida do preço a partir de 2003 deveu-se sobretudo à procura mundial, e não a choques de oferta."
+  },
+  {
+   "id": "blanchard-gali-2007",
+   "autores": [
+    "Blanchard, O. J.",
+    "Galí, J."
+   ],
+   "ano": 2007,
+   "titulo": "The macroeconomic effects of oil price shocks: Why are the 2000s so different from the 1970s?",
+   "tipo": "documento",
+   "serie": "NBER Working Paper No. 13368",
+   "editora": "National Bureau of Economic Research",
+   "doi": "10.3386/w13368",
+   "geografia": "Economias industrializadas",
+   "regiao": "Economias avançadas",
+   "periodo": "1970–2007",
+   "frequencia": "trimestral",
+   "metodo": "VAR estimado em subamostras para comparar as décadas",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "inflacao"
+   ],
+   "conclusao": "Os choques do petróleo da década de 2000 tiveram efeitos muito menores no produto e na inflação do que os da década de 1970. Os autores apontam a ausência de outros choques adversos em simultâneo, o menor peso do petróleo na economia, mercados de trabalho mais flexíveis e a maior credibilidade da política monetária."
+  },
+  {
+   "id": "sachs-warner-2001",
+   "autores": [
+    "Sachs, J. D.",
+    "Warner, A. M."
+   ],
+   "ano": 2001,
+   "titulo": "The curse of natural resources",
+   "tipo": "artigo",
+   "revista": "European Economic Review",
+   "volume": "45",
+   "numero": "4–6",
+   "paginas": "827–838",
+   "doi": "10.1016/S0014-2921(01)00125-8",
+   "geografia": "Comparação internacional",
+   "regiao": "Global",
+   "periodo": "1970–1990",
+   "frequencia": "anual",
+   "metodo": "Regressões de crescimento em secção cruzada",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "diversificacao"
+   ],
+   "conclusao": "Os países ricos em recursos naturais tenderam a crescer menos do que os restantes, mesmo controlando a geografia e o clima. Os autores ligam a maldição dos recursos aos preços internos elevados das economias com abundância de recursos, que as afastaram do crescimento puxado pelas exportações."
+  },
+  {
+   "id": "mehlum-2006",
+   "autores": [
+    "Mehlum, H.",
+    "Moene, K.",
+    "Torvik, R."
+   ],
+   "ano": 2006,
+   "titulo": "Institutions and the resource curse",
+   "tipo": "artigo",
+   "revista": "The Economic Journal",
+   "volume": "116",
+   "numero": "508",
+   "paginas": "1–20",
+   "doi": "10.1111/j.1468-0297.2006.01045.x",
+   "geografia": "Comparação internacional",
+   "regiao": "Global",
+   "periodo": "1965–1990",
+   "frequencia": "anual",
+   "metodo": "Regressões de crescimento com interacção entre recursos naturais e qualidade institucional",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "petroleo",
+    "crescimento",
+    "diversificacao"
+   ],
+   "conclusao": "A maldição dos recursos só se verifica em países com instituições fracas, que favorecem a captura de rendas. Onde as instituições protegem os produtores, a abundância de recursos deixa de prejudicar o crescimento."
+  },
+  {
+   "id": "corden-neary-1982",
+   "autores": [
+    "Corden, W. M.",
+    "Neary, J. P."
+   ],
+   "ano": 1982,
+   "titulo": "Booming sector and de-industrialisation in a small open economy",
+   "tipo": "artigo",
+   "revista": "The Economic Journal",
+   "volume": "92",
+   "numero": "368",
+   "paginas": "825–848",
+   "doi": "10.2307/2232670",
+   "geografia": "Modelo teórico de pequena economia aberta",
+   "regiao": "Teoria",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "Modelo teórico de três sectores",
+   "tipologia": "Modelo teórico",
+   "temas": [
+    "petroleo",
+    "diversificacao",
+    "cambio"
+   ],
+   "conclusao": "Um boom num sector de recursos gera um efeito de despesa e um efeito de deslocação de recursos que apreciam o câmbio real e contraem o sector transaccionável tradicional, sobretudo a indústria. É o modelo de referência da doença holandesa."
+  },
+  {
+   "id": "reinhart-rogoff-2010",
+   "autores": [
+    "Reinhart, C. M.",
+    "Rogoff, K. S."
+   ],
+   "ano": 2010,
+   "titulo": "Growth in a time of debt",
+   "tipo": "artigo",
+   "revista": "American Economic Review",
+   "volume": "100",
+   "numero": "2",
+   "paginas": "573–578",
+   "doi": "10.1257/aer.100.2.573",
+   "geografia": "44 países",
+   "regiao": "Global",
+   "periodo": "Cerca de dois séculos",
+   "frequencia": "anual",
+   "metodo": "Comparação do crescimento por escalões de dívida pública",
+   "tipologia": "Análise descritiva",
+   "temas": [
+    "divida",
+    "crescimento",
+    "inflacao"
+   ],
+   "conclusao": "Acima de cerca de 90% do PIB, a dívida pública associa-se a um crescimento mediano cerca de um ponto percentual mais baixo; abaixo desse limiar a relação é fraca. Nas economias emergentes, o limiar para a dívida externa é mais baixo, perto de 60% do PIB."
+  },
+  {
+   "id": "herndon-2014",
+   "autores": [
+    "Herndon, T.",
+    "Ash, M.",
+    "Pollin, R."
+   ],
+   "ano": 2014,
+   "titulo": "Does high public debt consistently stifle economic growth? A critique of Reinhart and Rogoff",
+   "tipo": "artigo",
+   "revista": "Cambridge Journal of Economics",
+   "volume": "38",
+   "numero": "2",
+   "paginas": "257–279",
+   "doi": "10.1093/cje/bet075",
+   "geografia": "20 economias avançadas",
+   "regiao": "Economias avançadas",
+   "periodo": "1946–2009",
+   "frequencia": "anual",
+   "metodo": "Replicação dos cálculos de Reinhart e Rogoff",
+   "tipologia": "Análise descritiva",
+   "temas": [
+    "divida",
+    "crescimento"
+   ],
+   "conclusao": "A replicação encontrou erros de cálculo, exclusões selectivas de dados e uma ponderação pouco convencional. Corrigidos, os dados mostram um crescimento médio de 2,2% nos países com dívida acima de 90% do PIB, e não uma contracção, e a relação entre dívida e crescimento varia muito entre países e períodos."
+  },
+  {
+   "id": "checherita-rother-2012",
+   "autores": [
+    "Checherita-Westphal, C.",
+    "Rother, P."
+   ],
+   "ano": 2012,
+   "titulo": "The impact of high government debt on economic growth and its channels: An empirical investigation for the euro area",
+   "tipo": "artigo",
+   "revista": "European Economic Review",
+   "volume": "56",
+   "numero": "7",
+   "paginas": "1392–1405",
+   "geografia": "12 países da área do euro",
+   "regiao": "Economias avançadas",
+   "periodo": "Cerca de 40 anos desde 1970",
+   "frequencia": "anual",
+   "metodo": "Painel com termo quadrático da dívida, efeitos fixos e variáveis instrumentais",
+   "tipologia": "Painel",
+   "temas": [
+    "divida",
+    "crescimento",
+    "poupanca",
+    "investimento"
+   ],
+   "conclusao": "A dívida pública tem um efeito não linear, em U invertido, no crescimento per capita, com ponto de viragem entre 90% e 100% do PIB; os intervalos de confiança admitem que o efeito negativo comece por volta de 70% a 80%. Os canais incluem a poupança privada, o investimento público, a produtividade total dos factores e as taxas de juro soberanas."
+  },
+  {
+   "id": "pattillo-2002",
+   "autores": [
+    "Pattillo, C.",
+    "Poirson, H.",
+    "Ricci, L."
+   ],
+   "ano": 2002,
+   "titulo": "External debt and growth",
+   "tipo": "documento",
+   "serie": "IMF Working Paper No. 2002/069",
+   "editora": "International Monetary Fund",
+   "doi": "10.5089/9781451849073.001",
+   "geografia": "93 países em desenvolvimento",
+   "regiao": "Países em desenvolvimento",
+   "periodo": "1969–1998",
+   "frequencia": "anual",
+   "metodo": "Painel com especificações não lineares da dívida",
+   "tipologia": "Painel",
+   "temas": [
+    "divida",
+    "crescimento",
+    "investimento",
+    "externo"
+   ],
+   "conclusao": "O efeito da dívida externa no crescimento é não linear. A diferença de crescimento per capita entre países com dívida, em valor actual, abaixo de 100% e acima de 300% das exportações excede 2 pontos percentuais por ano, e a dívida elevada prejudica sobretudo a eficiência do investimento, mais do que o seu volume."
+  },
+  {
+   "id": "blanchard-perotti-2002",
+   "autores": [
+    "Blanchard, O.",
+    "Perotti, R."
+   ],
+   "ano": 2002,
+   "titulo": "An empirical characterization of the dynamic effects of changes in government spending and taxes on output",
+   "tipo": "artigo",
+   "revista": "The Quarterly Journal of Economics",
+   "volume": "117",
+   "numero": "4",
+   "paginas": "1329–1368",
+   "doi": "10.1162/003355302320935043",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1947–1997",
+   "frequencia": "trimestral",
+   "metodo": "VAR estrutural identificado com informação institucional sobre impostos e transferências",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "orcamento",
+    "crescimento",
+    "consumo",
+    "investimento"
+   ],
+   "conclusao": "Os aumentos da despesa pública elevam o produto e o consumo privado, e os aumentos de impostos reduzem o produto. Em ambos os casos, o investimento privado diminui, sinal de efeito de exclusão."
+  },
+  {
+   "id": "ilzetzki-2013",
+   "autores": [
+    "Ilzetzki, E.",
+    "Mendoza, E. G.",
+    "Végh, C. A."
+   ],
+   "ano": 2013,
+   "titulo": "How big (small?) are fiscal multipliers?",
+   "tipo": "artigo",
+   "revista": "Journal of Monetary Economics",
+   "volume": "60",
+   "numero": "2",
+   "paginas": "239–254",
+   "geografia": "44 países, 20 de rendimento elevado e 24 em desenvolvimento",
+   "regiao": "Global",
+   "periodo": null,
+   "frequencia": "trimestral",
+   "metodo": "VAR estrutural em painel",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "orcamento",
+    "crescimento",
+    "divida",
+    "cambio"
+   ],
+   "conclusao": "O multiplicador da despesa pública depende das características do país: é maior nas economias industrializadas do que nas em desenvolvimento, relativamente grande com câmbio fixo e praticamente nulo com câmbio flexível, nulo nas economias muito abertas e negativo nos países com dívida pública elevada."
+  },
+  {
+   "id": "devarajan-1996",
+   "autores": [
+    "Devarajan, S.",
+    "Swaroop, V.",
+    "Zou, H."
+   ],
+   "ano": 1996,
+   "titulo": "The composition of public expenditure and economic growth",
+   "tipo": "artigo",
+   "revista": "Journal of Monetary Economics",
+   "volume": "37",
+   "numero": "2",
+   "paginas": "313–344",
+   "geografia": "43 países em desenvolvimento",
+   "regiao": "Países em desenvolvimento",
+   "periodo": "1970–1990",
+   "frequencia": "anual",
+   "metodo": "Painel com médias móveis de cinco anos",
+   "tipologia": "Painel",
+   "temas": [
+    "orcamento",
+    "crescimento",
+    "investimento"
+   ],
+   "conclusao": "Nos países em desenvolvimento, aumentar o peso da despesa corrente teve efeito positivo e significativo no crescimento, enquanto a despesa de capital teve efeito negativo. Os autores sugerem que despesas tidas como produtivas podem tornar-se improdutivas quando usadas em excesso."
+  },
+  {
+   "id": "barro-1991",
+   "autores": [
+    "Barro, R. J."
+   ],
+   "ano": 1991,
+   "titulo": "Economic growth in a cross section of countries",
+   "tipo": "artigo",
+   "revista": "The Quarterly Journal of Economics",
+   "volume": "106",
+   "numero": "2",
+   "paginas": "407–443",
+   "doi": "10.2307/2937943",
+   "geografia": "98 países",
+   "regiao": "Global",
+   "periodo": "1960–1985",
+   "frequencia": "anual",
+   "metodo": "Regressões de crescimento em secção cruzada",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "crescimento",
+    "orcamento",
+    "investimento",
+    "populacao"
+   ],
+   "conclusao": "Para um dado PIB per capita inicial, o crescimento aumenta com o capital humano inicial e diminui com o peso do consumo público no PIB e com a instabilidade política. Os países pobres tendem a aproximar-se dos ricos quando têm capital humano elevado face ao seu rendimento."
+  },
+  {
+   "id": "dhsy-1978",
+   "autores": [
+    "Davidson, J. E. H.",
+    "Hendry, D. F.",
+    "Srba, F.",
+    "Yeo, S."
+   ],
+   "ano": 1978,
+   "titulo": "Econometric modelling of the aggregate time-series relationship between consumers' expenditure and income in the United Kingdom",
+   "tipo": "artigo",
+   "revista": "The Economic Journal",
+   "volume": "88",
+   "numero": "352",
+   "paginas": "661–692",
+   "geografia": "Reino Unido",
+   "regiao": "Economias avançadas",
+   "periodo": null,
+   "frequencia": "trimestral",
+   "metodo": "Modelo de correcção do erro, construído do geral para o particular",
+   "tipologia": "VECM / cointegração",
+   "temas": [
+    "consumo",
+    "crescimento",
+    "inflacao"
+   ],
+   "conclusao": "O consumo britânico é bem descrito por um modelo de correcção do erro: no curto prazo acompanha as variações do rendimento e, quando o rácio entre consumo e rendimento se afasta do seu nível de longo prazo, corrige-se. A inflação reduz o consumo, ao erodir o valor real dos activos líquidos das famílias."
+  },
+  {
+   "id": "hall-1978",
+   "autores": [
+    "Hall, R. E."
+   ],
+   "ano": 1978,
+   "titulo": "Stochastic implications of the life cycle-permanent income hypothesis: Theory and evidence",
+   "tipo": "artigo",
+   "revista": "Journal of Political Economy",
+   "volume": "86",
+   "numero": "6",
+   "paginas": "971–987",
+   "doi": "10.1086/260724",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "Pós-guerra",
+   "frequencia": "trimestral",
+   "metodo": "Regressões do consumo sobre informação desfasada",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "consumo",
+    "crescimento"
+   ],
+   "conclusao": "Se as famílias têm expectativas racionais e seguem a hipótese do rendimento permanente, o consumo segue aproximadamente um passeio aleatório: além do consumo do período anterior, nenhuma informação passada ajuda a prevê-lo. Os dados norte-americanos confirmam-no para o rendimento desfasado, mas não para as cotações das acções."
+  },
+  {
+   "id": "campbell-mankiw-1989",
+   "autores": [
+    "Campbell, J. Y.",
+    "Mankiw, N. G."
+   ],
+   "ano": 1989,
+   "titulo": "Consumption, income, and interest rates: Reinterpreting the time series evidence",
+   "tipo": "capitulo",
+   "livro": "NBER macroeconomics annual 1989",
+   "editores": "O. J. Blanchard & S. Fischer",
+   "volume": "4",
+   "paginas": "185–216",
+   "editora": "MIT Press",
+   "geografia": "Estados Unidos e outros países do G7",
+   "regiao": "Economias avançadas",
+   "periodo": null,
+   "frequencia": "trimestral",
+   "metodo": "Regressões com variáveis instrumentais",
+   "tipologia": "Variáveis instrumentais",
+   "temas": [
+    "consumo",
+    "crescimento",
+    "juros"
+   ],
+   "conclusao": "Cerca de metade do rendimento pertence a famílias que gastam o rendimento corrente, e não o permanente; por isso o consumo reage em excesso às variações previsíveis do rendimento. A taxa de juro real tem pouco efeito no crescimento do consumo."
+  },
+  {
+   "id": "mrw-1992",
+   "autores": [
+    "Mankiw, N. G.",
+    "Romer, D.",
+    "Weil, D. N."
+   ],
+   "ano": 1992,
+   "titulo": "A contribution to the empirics of economic growth",
+   "tipo": "artigo",
+   "revista": "The Quarterly Journal of Economics",
+   "volume": "107",
+   "numero": "2",
+   "paginas": "407–437",
+   "doi": "10.2307/2118477",
+   "geografia": "98 países",
+   "regiao": "Global",
+   "periodo": "1960–1985",
+   "frequencia": "anual",
+   "metodo": "MQO em secção cruzada do modelo de Solow aumentado com capital humano",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "crescimento",
+    "investimento",
+    "poupanca",
+    "populacao"
+   ],
+   "conclusao": "O modelo de Solow aumentado com capital humano explica cerca de 80% da variação internacional do rendimento per capita, com efeito positivo da taxa de investimento e negativo do crescimento populacional. Os países convergem, condicionalmente à poupança e ao crescimento da população, a cerca de 2% ao ano."
+  },
+  {
+   "id": "levine-renelt-1992",
+   "autores": [
+    "Levine, R.",
+    "Renelt, D."
+   ],
+   "ano": 1992,
+   "titulo": "A sensitivity analysis of cross-country growth regressions",
+   "tipo": "artigo",
+   "revista": "American Economic Review",
+   "volume": "82",
+   "numero": "4",
+   "paginas": "942–963",
+   "geografia": "Comparação internacional",
+   "regiao": "Global",
+   "periodo": "1960–1989",
+   "frequencia": "anual",
+   "metodo": "Análise de limites extremos de regressões de crescimento",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "crescimento",
+    "investimento",
+    "comercio"
+   ],
+   "conclusao": "Quase todas as variáveis usadas para explicar o crescimento perdem significância quando se muda o conjunto de controlos. A excepção robusta é a taxa de investimento, positivamente ligada ao crescimento; a abertura comercial associa-se ao investimento, e não directamente ao crescimento."
+  },
+  {
+   "id": "feldstein-horioka-1980",
+   "autores": [
+    "Feldstein, M.",
+    "Horioka, C."
+   ],
+   "ano": 1980,
+   "titulo": "Domestic saving and international capital flows",
+   "tipo": "artigo",
+   "revista": "The Economic Journal",
+   "volume": "90",
+   "numero": "358",
+   "paginas": "314–329",
+   "doi": "10.2307/2231790",
+   "geografia": "16 países da OCDE",
+   "regiao": "Economias avançadas",
+   "periodo": "1960–1974",
+   "frequencia": "anual",
+   "metodo": "MQO em secção cruzada do investimento sobre a poupança, em percentagem do PIB",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "poupanca",
+    "investimento",
+    "externo"
+   ],
+   "conclusao": "O coeficiente da poupança interna na explicação do investimento interno é próximo de 0,9: a poupança tende a ser investida no país de origem. O resultado contraria a hipótese de mobilidade perfeita do capital e ficou conhecido como o enigma de Feldstein-Horioka."
+  },
+  {
+   "id": "balassa-1978",
+   "autores": [
+    "Balassa, B."
+   ],
+   "ano": 1978,
+   "titulo": "Exports and economic growth: Further evidence",
+   "tipo": "artigo",
+   "revista": "Journal of Development Economics",
+   "volume": "5",
+   "numero": "2",
+   "paginas": "181–189",
+   "geografia": "Países em desenvolvimento semi-industrializados",
+   "regiao": "Países em desenvolvimento",
+   "periodo": "1960–1973",
+   "frequencia": "anual",
+   "metodo": "Regressão com uma função de produção alargada às exportações",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "comercio",
+    "crescimento"
+   ],
+   "conclusao": "O crescimento das exportações contribui para o crescimento do produto para além dos contributos do trabalho e do capital, o que apoia estratégias de crescimento orientadas para a exportação."
+  },
+  {
+   "id": "feder-1983",
+   "autores": [
+    "Feder, G."
+   ],
+   "ano": 1983,
+   "titulo": "On exports and economic growth",
+   "tipo": "artigo",
+   "revista": "Journal of Development Economics",
+   "volume": "12",
+   "numero": "1–2",
+   "paginas": "59–73",
+   "geografia": "Países semi-industrializados",
+   "regiao": "Países em desenvolvimento",
+   "periodo": "1964–1973",
+   "frequencia": "anual",
+   "metodo": "Modelo de dois sectores, exportador e não exportador, estimado por MQO",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "comercio",
+    "crescimento"
+   ],
+   "conclusao": "O sector exportador tem produtividade marginal dos factores mais alta e gera efeitos externos positivos no resto da economia; deslocar recursos para as exportações pode, por si só, acelerar o crescimento."
+  },
+  {
+   "id": "king-levine-1993",
+   "autores": [
+    "King, R. G.",
+    "Levine, R."
+   ],
+   "ano": 1993,
+   "titulo": "Finance and growth: Schumpeter might be right",
+   "tipo": "artigo",
+   "revista": "The Quarterly Journal of Economics",
+   "volume": "108",
+   "numero": "3",
+   "paginas": "717–737",
+   "doi": "10.2307/2118406",
+   "geografia": "80 países",
+   "regiao": "Global",
+   "periodo": "1960–1989",
+   "frequencia": "anual",
+   "metodo": "Regressões de crescimento em secção cruzada e em painel",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "banca",
+    "crescimento",
+    "investimento"
+   ],
+   "conclusao": "Os indicadores de desenvolvimento financeiro, como a dimensão do sistema bancário e o peso do crédito ao sector privado, estão fortemente associados ao crescimento, à acumulação de capital e à produtividade, e o nível inicial de desenvolvimento financeiro prevê o crescimento das décadas seguintes."
+  },
+  {
+   "id": "emran-farazi-2009",
+   "autores": [
+    "Emran, M. S.",
+    "Farazi, S."
+   ],
+   "ano": 2009,
+   "titulo": "Lazy banks? Government borrowing and private credit in developing countries",
+   "tipo": "documento",
+   "serie": "IIEP Working Paper 2009-9",
+   "editora": "Institute for International Economic Policy, George Washington University",
+   "url": "https://ideas.repec.org/p/gwi/wpaper/2009-09.html",
+   "geografia": "60 países em desenvolvimento",
+   "regiao": "Países em desenvolvimento",
+   "periodo": null,
+   "frequencia": "anual",
+   "metodo": "Painel com variáveis instrumentais baseadas na estrutura do sistema político",
+   "tipologia": "Variáveis instrumentais",
+   "temas": [
+    "banca",
+    "divida",
+    "orcamento",
+    "investimento"
+   ],
+   "conclusao": "Cada dólar adicional que o Estado pede emprestado aos bancos domésticos reduz o crédito ao sector privado em cerca de 1,40 dólares. A evidência é coerente com um modelo de «bancos preguiçosos», que preferem financiar o Estado a avaliar e financiar empresas."
+  },
+  {
+   "id": "beck-2015",
+   "autores": [
+    "Beck, R.",
+    "Jakubik, P.",
+    "Piloiu, A."
+   ],
+   "ano": 2015,
+   "titulo": "Key determinants of non-performing loans: New evidence from a global sample",
+   "tipo": "artigo",
+   "revista": "Open Economies Review",
+   "volume": "26",
+   "numero": "3",
+   "paginas": "525–550",
+   "geografia": "75 países",
+   "regiao": "Global",
+   "periodo": "2000–2010",
+   "frequencia": "anual",
+   "metodo": "Painel dinâmico estimado por GMM",
+   "tipologia": "Painel",
+   "temas": [
+    "banca",
+    "crescimento",
+    "cambio",
+    "juros"
+   ],
+   "conclusao": "O crédito malparado aumenta quando o crescimento do PIB real abranda, quando as cotações bolsistas caem, quando as taxas de juro dos empréstimos sobem e, nos países com muitos empréstimos em moeda estrangeira a devedores sem cobertura, quando a moeda se deprecia."
+  },
+  {
+   "id": "kraft-1978",
+   "autores": [
+    "Kraft, J.",
+    "Kraft, A."
+   ],
+   "ano": 1978,
+   "titulo": "On the relationship between energy and GNP",
+   "tipo": "artigo",
+   "revista": "The Journal of Energy and Development",
+   "volume": "3",
+   "numero": "2",
+   "paginas": "401–403",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1947–1974",
+   "frequencia": "anual",
+   "metodo": "Teste de causalidade de Sims",
+   "tipologia": "Causalidade",
+   "temas": [
+    "energia",
+    "crescimento"
+   ],
+   "conclusao": "A causalidade vai do produto para o consumo de energia, e não o inverso, o que sugere que políticas de poupança de energia não prejudicariam o crescimento. O estudo inaugurou a literatura sobre a relação entre energia e crescimento."
+  },
+  {
+   "id": "wolde-rufael-2006",
+   "autores": [
+    "Wolde-Rufael, Y."
+   ],
+   "ano": 2006,
+   "titulo": "Electricity consumption and economic growth: A time series experience for 17 African countries",
+   "tipo": "artigo",
+   "revista": "Energy Policy",
+   "volume": "34",
+   "numero": "10",
+   "paginas": "1106–1114",
+   "url": "https://ideas.repec.org/a/eee/enepol/v34y2006i10p1106-1114.html",
+   "geografia": "17 países africanos",
+   "regiao": "África",
+   "periodo": "1971–2001",
+   "frequencia": "anual",
+   "metodo": "Teste de cointegração por limites (ARDL) e causalidade de Toda-Yamamoto",
+   "tipologia": "ARDL / NARDL",
+   "temas": [
+    "energia",
+    "crescimento"
+   ],
+   "conclusao": "Os resultados variam entre países: em alguns, o crescimento causa o consumo de electricidade; noutros, o consumo de electricidade causa o crescimento; noutros ainda, a causalidade é bidireccional ou não existe. Não há uma regra única para a região."
+  },
+  {
+   "id": "campa-goldberg-2005",
+   "autores": [
+    "Campa, J. M.",
+    "Goldberg, L. S."
+   ],
+   "ano": 2005,
+   "titulo": "Exchange rate pass-through into import prices",
+   "tipo": "artigo",
+   "revista": "The Review of Economics and Statistics",
+   "volume": "87",
+   "numero": "4",
+   "paginas": "679–690",
+   "doi": "10.1162/003465305775098189",
+   "geografia": "23 países da OCDE",
+   "regiao": "Economias avançadas",
+   "periodo": "1975–2003",
+   "frequencia": "trimestral",
+   "metodo": "Regressões por país da transmissão cambial aos preços de importação",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "cambio",
+    "inflacao",
+    "comercio"
+   ],
+   "conclusao": "A transmissão do câmbio aos preços de importação é parcial no curto prazo e maior no longo prazo. A descida da transmissão ao longo do tempo explica-se sobretudo pela mudança da composição das importações, da energia e das matérias-primas para os bens manufacturados, mais do que pelo ambiente macroeconómico."
+  },
+  {
+   "id": "taylor-2000",
+   "autores": [
+    "Taylor, J. B."
+   ],
+   "ano": 2000,
+   "titulo": "Low inflation, pass-through, and the pricing power of firms",
+   "tipo": "artigo",
+   "revista": "European Economic Review",
+   "volume": "44",
+   "numero": "7",
+   "paginas": "1389–1408",
+   "geografia": "Economias avançadas",
+   "regiao": "Economias avançadas",
+   "periodo": null,
+   "frequencia": null,
+   "metodo": "Modelo de fixação de preços com evidência empírica",
+   "tipologia": "Modelo teórico",
+   "temas": [
+    "cambio",
+    "inflacao"
+   ],
+   "conclusao": "A transmissão dos custos e do câmbio aos preços diminui quando a inflação é baixa, porque as empresas esperam que as variações de custos sejam menos persistentes. Uma inflação baixa e credível reduz, assim, a repercussão dos choques nos preços."
+  },
+  {
+   "id": "mccandless-weber-1995",
+   "autores": [
+    "McCandless, G. T., Jr.",
+    "Weber, W. E."
+   ],
+   "ano": 1995,
+   "titulo": "Some monetary facts",
+   "tipo": "artigo",
+   "revista": "Federal Reserve Bank of Minneapolis Quarterly Review",
+   "volume": "19",
+   "numero": "3",
+   "paginas": "2–11",
+   "geografia": "110 países",
+   "regiao": "Global",
+   "periodo": "30 anos",
+   "frequencia": "anual",
+   "metodo": "Correlações entre médias de longo prazo das taxas de crescimento",
+   "tipologia": "Análise descritiva",
+   "temas": [
+    "moeda",
+    "inflacao",
+    "crescimento"
+   ],
+   "conclusao": "No longo prazo, o crescimento da massa monetária e a inflação têm uma correlação quase perfeita, entre 0,92 e 0,96 consoante o agregado, mas nenhum dos dois se correlaciona com o crescimento real do produto, excepto numa subamostra de países da OCDE, onde moeda e produto têm relação positiva."
+  },
+  {
+   "id": "phillips-1958",
+   "autores": [
+    "Phillips, A. W."
+   ],
+   "ano": 1958,
+   "titulo": "The relation between unemployment and the rate of change of money wage rates in the United Kingdom, 1861–1957",
+   "tipo": "artigo",
+   "revista": "Economica",
+   "volume": "25",
+   "numero": "100",
+   "paginas": "283–299",
+   "doi": "10.1111/j.1468-0335.1958.tb00003.x",
+   "geografia": "Reino Unido",
+   "regiao": "Economias avançadas",
+   "periodo": "1861–1957",
+   "frequencia": "anual",
+   "metodo": "Ajustamento de uma curva não linear aos dados",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "inflacao",
+    "emprego",
+    "salarios"
+   ],
+   "conclusao": "Existe uma relação negativa e não linear entre a taxa de desemprego e o ritmo de subida dos salários nominais: com desemprego baixo, os salários sobem depressa; com desemprego alto, quase estagnam. A relação ficou conhecida como curva de Phillips."
+  },
+  {
+   "id": "okun-1962",
+   "autores": [
+    "Okun, A. M."
+   ],
+   "ano": 1962,
+   "titulo": "Potential GNP: Its measurement and significance",
+   "tipo": "capitulo",
+   "livro": "Proceedings of the Business and Economic Statistics Section",
+   "paginas": "98–104",
+   "editora": "American Statistical Association",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1947–1960",
+   "frequencia": "trimestral",
+   "metodo": "Regressões entre o desemprego e o hiato do produto",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "emprego",
+    "crescimento"
+   ],
+   "conclusao": "Cada ponto percentual de desemprego acima de 4% corresponde a uma perda de cerca de 3% do produto face ao potencial. Esta regra empírica, conhecida como lei de Okun, liga o mercado de trabalho ao ciclo económico."
+  },
+  {
+   "id": "taylor-1993",
+   "autores": [
+    "Taylor, J. B."
+   ],
+   "ano": 1993,
+   "titulo": "Discretion versus policy rules in practice",
+   "tipo": "artigo",
+   "revista": "Carnegie-Rochester Conference Series on Public Policy",
+   "volume": "39",
+   "paginas": "195–214",
+   "doi": "10.1016/0167-2231(93)90009-L",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1987–1992",
+   "frequencia": "trimestral",
+   "metodo": "Regra de política monetária comparada com a taxa de juro observada",
+   "tipologia": "Modelo teórico",
+   "temas": [
+    "juros",
+    "inflacao",
+    "crescimento"
+   ],
+   "conclusao": "Uma regra simples, em que a taxa de juro de referência sobe 1,5 pontos por cada ponto de inflação e 0,5 pontos por cada ponto de hiato do produto, descreve bem a política da Reserva Federal entre 1987 e 1992. É a chamada regra de Taylor."
+  },
+  {
+   "id": "fama-1975",
+   "autores": [
+    "Fama, E. F."
+   ],
+   "ano": 1975,
+   "titulo": "Short-term interest rates as predictors of inflation",
+   "tipo": "artigo",
+   "revista": "American Economic Review",
+   "volume": "65",
+   "numero": "3",
+   "paginas": "269–282",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1953–1971",
+   "frequencia": "mensal",
+   "metodo": "Regressões da inflação sobre a taxa de juro dos bilhetes do Tesouro",
+   "tipologia": "Regressão (MQO)",
+   "temas": [
+    "juros",
+    "inflacao"
+   ],
+   "conclusao": "As taxas de juro de curto prazo incorporam a informação disponível sobre a inflação futura, e a taxa de juro real esperada foi aproximadamente constante no período. Os resultados apoiam o efeito de Fisher e a eficiência do mercado de títulos."
+  },
+  {
+   "id": "stock-watson-2001",
+   "autores": [
+    "Stock, J. H.",
+    "Watson, M. W."
+   ],
+   "ano": 2001,
+   "titulo": "Vector autoregressions",
+   "tipo": "artigo",
+   "revista": "Journal of Economic Perspectives",
+   "volume": "15",
+   "numero": "4",
+   "paginas": "101–115",
+   "doi": "10.1257/jep.15.4.101",
+   "geografia": "Estados Unidos",
+   "regiao": "Economias avançadas",
+   "periodo": "1960–2000",
+   "frequencia": "trimestral",
+   "metodo": "VAR com inflação, desemprego e taxa de juro, nas formas reduzida, recursiva e estrutural",
+   "tipologia": "VAR / SVAR",
+   "temas": [
+    "inflacao",
+    "emprego",
+    "juros"
+   ],
+   "conclusao": "Os VAR descrevem bem os dados e prevêem razoavelmente a inflação, o desemprego e a taxa de juro, mas a leitura estrutural, como o efeito de um choque de política monetária, depende de hipóteses de identificação que têm de ser justificadas pela teoria e pelas instituições."
+  },
+  {
+   "id": "johansen-juselius-1990",
+   "autores": [
+    "Johansen, S.",
+    "Juselius, K."
+   ],
+   "ano": 1990,
+   "titulo": "Maximum likelihood estimation and inference on cointegration: With applications to the demand for money",
+   "tipo": "artigo",
+   "revista": "Oxford Bulletin of Economics and Statistics",
+   "volume": "52",
+   "numero": "2",
+   "paginas": "169–210",
+   "doi": "10.1111/j.1468-0084.1990.mp52002003.x",
+   "geografia": "Dinamarca e Finlândia",
+   "regiao": "Economias avançadas",
+   "periodo": null,
+   "frequencia": "trimestral",
+   "metodo": "Cointegração por máxima verosimilhança (procedimento de Johansen)",
+   "tipologia": "VECM / cointegração",
+   "temas": [
+    "moeda",
+    "juros",
+    "crescimento",
+    "inflacao"
+   ],
+   "conclusao": "O procedimento de Johansen permite testar e estimar relações de cointegração por máxima verosimilhança. Aplicado à procura de moeda da Dinamarca, revela uma relação de longo prazo entre a moeda real, o rendimento real e as taxas de juro, interpretável como função procura de moeda."
+  },
+  {
+   "id": "karabarbounis-neiman-2014",
+   "autores": [
+    "Karabarbounis, L.",
+    "Neiman, B."
+   ],
+   "ano": 2014,
+   "titulo": "The global decline of the labor share",
+   "tipo": "artigo",
+   "revista": "The Quarterly Journal of Economics",
+   "volume": "129",
+   "numero": "1",
+   "paginas": "61–103",
+   "doi": "10.1093/qje/qjt032",
+   "geografia": "Comparação internacional",
+   "regiao": "Global",
+   "periodo": "Desde o início da década de 1980",
+   "frequencia": "anual",
+   "metodo": "Painel por país e sector, com estimação da elasticidade de substituição entre capital e trabalho",
+   "tipologia": "Painel",
+   "temas": [
+    "salarios",
+    "investimento"
+   ],
+   "conclusao": "A parte do rendimento que remunera o trabalho caiu na maioria dos países e sectores desde o início da década de 1980. Cerca de metade da descida explica-se pela queda do preço relativo dos bens de investimento, que levou as empresas a substituir trabalho por capital."
+  },
+  {
+   "id": "chinn-prasad-2003",
+   "autores": [
+    "Chinn, M. D.",
+    "Prasad, E. S."
+   ],
+   "ano": 2003,
+   "titulo": "Medium-term determinants of current accounts in industrial and developing countries: An empirical exploration",
+   "tipo": "artigo",
+   "revista": "Journal of International Economics",
+   "volume": "59",
+   "numero": "1",
+   "paginas": "47–76",
+   "geografia": "18 países industrializados e 71 em desenvolvimento",
+   "regiao": "Global",
+   "periodo": "1971–1995",
+   "frequencia": "anual",
+   "metodo": "Regressões em painel e em secção cruzada com médias de cinco anos",
+   "tipologia": "Painel",
+   "temas": [
+    "externo",
+    "orcamento",
+    "comercio"
+   ],
+   "conclusao": "O saldo orçamental e a posição inicial de activos externos líquidos estão positivamente associados ao saldo da balança corrente. Nos países em desenvolvimento, o aprofundamento financeiro e a volatilidade dos termos de troca associam-se também a saldos correntes mais elevados."
+  }
+ ]
+}
